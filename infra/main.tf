@@ -28,7 +28,7 @@ variable "image_tag" {
 }
 
 resource "azurerm_resource_group" "prod" {
-  name     = "rg-terraform-prod"
+  name     = "rg-terraform-prod-v2"
   location = "North Europe"
 }
 
